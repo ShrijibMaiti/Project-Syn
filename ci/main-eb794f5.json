@@ -1,0 +1,16 @@
+{
+  "run_id": "main-eb794f5",
+  "sha": "eb794f5ba347a96c969fea1d8bc62da99f48be4b",
+  "event": "push",
+  "pr_number": null,
+  "manifest": "syn.ci.json",
+  "started_at": 1796749849.8842711,
+  "verdict": "refuse",
+  "exit_code": 1,
+  "runs": [
+    "main-eb794f5"
+  ],
+  "error": null,
+  "kappa_floor": 5.065544810831317e-06,
+  "finished_at": 1796749882.150911
+}
